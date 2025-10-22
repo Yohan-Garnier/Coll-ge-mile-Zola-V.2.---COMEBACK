@@ -1,0 +1,37 @@
+{
+    "banned_words": [],
+    "banned_domains": [],
+    "blacklisted_users": [],
+    "anti_raid": {
+        "enabled": true,
+        "max_joins_per_minute": 5,
+        "lockdown_duration": 300
+    },
+    "auto_mod": {
+        "spam_threshold": 5,
+        "spam_interval": 5,
+        "max_mentions": 5,
+        "block_invites": true
+    },
+    "warnings": {
+        "warn_threshold_kick": 3,
+        "warn_threshold_ban": 5
+    },
+    "welcome_channel": "1421188527923662927",
+    "goodbye_channel": null,
+    "log_channel": "1421231743251513386",
+    "welcome_message": "Bienvenue {user} sur le serveur {server} ! 🎓",
+    "goodbye_message": "Au revoir {user}, bonne continuation ! 👋",
+    "ticket_category": "1421188495665270927",
+    "ticket_log_channel": "1421231743251513386",
+    "ticket_panel_channel": null,
+    "ticket_category_inscription": "1426890765870829568",
+    "ticket_category_certificat": "1426890802818322443",
+    "ticket_category_absence": "1426890851598073876",
+    "ticket_category_orientation": "1426890904056103012",
+    "ticket_category_activite": "1426890958439452773",
+    "ticket_category_rdv": "1426890999543763016",
+    "ticket_category_support": "1426891047736446976",
+    "ticket_category_signalement": "1426891087112568902",
+    "ticket_category_autre": "1426891121144889505"
+}
